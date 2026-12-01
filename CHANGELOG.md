@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Update carvel-dev/vendir to v0.47.0 (giantswarm/vsphere-csi-driver-app#275)
 - Update architect to v10.17.5 (giantswarm/vsphere-csi-driver-app#274)
+- Update upstream vsphere-csi-driver chart to v3.8.1.
 - Update architect to v10.19.0 (giantswarm/vsphere-csi-driver-app#281)
 
 ## [3.5.0] - 2026-11-11
