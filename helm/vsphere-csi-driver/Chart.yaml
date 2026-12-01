@@ -3,7 +3,7 @@ name: vsphere-csi-driver
 # upstream version
 appVersion: 3.8.1
 # giantswarm app version
-version: 3.5.0
+version: null
 description: A Helm chart for vSphere CSI (Container Storage Interface) Driver
 home: https://github.com/giantswarm/vsphere-csi-driver-app
 keywords:
