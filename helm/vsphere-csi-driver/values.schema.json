@@ -3,6 +3,35 @@
     "type": "object",
     "additionalProperties": false,
     "properties": {
+        "ciliumNetworkPolicy": {
+            "type": "object",
+            "title": "Network policy",
+            "description": "Network policy of the CSI controller.",
+            "additionalProperties": false,
+            "properties": {
+                "enabled": {
+                    "type": "boolean",
+                    "title": "Render a CiliumNetworkPolicy. When false, a plain NetworkPolicy is rendered instead.",
+                    "default": true
+                },
+                "egress": {
+                    "type": "array",
+                    "title": "Replaces the default CiliumNetworkPolicy egress rules when set.",
+                    "items": {
+                        "type": "object"
+                    },
+                    "default": []
+                },
+                "ingress": {
+                    "type": "array",
+                    "title": "Replaces the default CiliumNetworkPolicy ingress rules when set.",
+                    "items": {
+                        "type": "object"
+                    },
+                    "default": []
+                }
+            }
+        },
         "config": {
             "type": "object",
             "title": "config",
